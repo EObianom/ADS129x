@@ -256,7 +256,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ADS1292.kicad_pro",
+    "filename": "Version_1.0.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -411,18 +411,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "ADS1292.kicad_sch",
-        "name": "Root",
+        "filename": "Version_1.0.kicad_sch",
+        "name": "Version_1.0",
         "uuid": "5a29c1ed-ffbe-44ae-aadc-5177738489bb"
       }
     ],
-    "used_designators": "#PWR1-20,#PWR23,#PWR25-27,#PWR42,#PWR54-55,#PWR64-76,C19-22,C24-27,C29-49,JP1,H2-3,R1-6,R13,R17,R21-28,J1-2,J4,TP3,U1,U4-6",
+    "used_designators": "#PWR1-23,#PWR25-27,#PWR42,#PWR54-55,#PWR64-76,C1-15,C19-22,C24-27,C29-49,JP1,H2-3,R1-6,R13,R17,R21-28,J1-4,TP1,TP3,U1,U4-6",
     "variants": []
   },
   "sheets": [
     [
       "5a29c1ed-ffbe-44ae-aadc-5177738489bb",
-      "Root"
+      "Version_1.0"
     ]
   ],
   "text_variables": {},

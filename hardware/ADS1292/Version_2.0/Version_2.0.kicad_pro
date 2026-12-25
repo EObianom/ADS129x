@@ -302,7 +302,7 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 0
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -416,7 +416,7 @@
         "uuid": "5a29c1ed-ffbe-44ae-aadc-5177738489bb"
       }
     ],
-    "used_designators": "#PWR1-20,#PWR23,#PWR25-27,#PWR42,#PWR54-55,#PWR64-76,C19-22,C24-27,C29-49,JP1,H2-3,R1-6,R13,R17,R21-28,J1-2,J4,TP3,U1,U4-6",
+    "used_designators": "#PWR1-20,#PWR23,#PWR25-27,#PWR42,#PWR54-55,#PWR64-76,C1-15,C19-22,C24-27,C29-49,JP1,H2-3,R1-6,R13,R17,R21-28,J1-4,TP1,TP3,U1,U4-6",
     "variants": []
   },
   "sheets": [
