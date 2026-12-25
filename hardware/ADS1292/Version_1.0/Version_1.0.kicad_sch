@@ -1692,7 +1692,6 @@
 				)
 			)
 			(embedded_fonts no)
-			(embedded_files)
 		)
 		(symbol "Jumper:SolderJumper_3_Bridged12"
 			(pin_names
@@ -2958,7 +2957,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_DRDY"
+	(global_label "ADS1292_DRDY"
 		(shape input)
 		(at 170.18 92.71 0)
 		(fields_autoplaced yes)
@@ -3048,7 +3047,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_MISO"
+	(global_label "ADS1292_MISO"
 		(shape input)
 		(at 231.14 69.85 0)
 		(fields_autoplaced yes)
@@ -3072,7 +3071,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_CLK"
+	(global_label "ADS1292_CLK"
 		(shape input)
 		(at 170.18 74.93 0)
 		(fields_autoplaced yes)
@@ -3096,7 +3095,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_RST"
+	(global_label "ADS1292_RST"
 		(shape input)
 		(at 231.14 77.47 0)
 		(fields_autoplaced yes)
@@ -3120,7 +3119,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_MOSI"
+	(global_label "ADS1292_MOSI"
 		(shape input)
 		(at 170.18 85.09 0)
 		(fields_autoplaced yes)
@@ -3144,7 +3143,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_SCK"
+	(global_label "ADS1292_SCK"
 		(shape input)
 		(at 231.14 67.31 0)
 		(fields_autoplaced yes)
@@ -3168,7 +3167,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_MOSI"
+	(global_label "ADS1292_MOSI"
 		(shape input)
 		(at 231.14 64.77 0)
 		(fields_autoplaced yes)
@@ -3192,7 +3191,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_START"
+	(global_label "ADS1292_START"
 		(shape input)
 		(at 170.18 72.39 0)
 		(fields_autoplaced yes)
@@ -3216,7 +3215,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_DRDY"
+	(global_label "ADS1292_DRDY"
 		(shape input)
 		(at 231.14 72.39 0)
 		(fields_autoplaced yes)
@@ -3262,7 +3261,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_MISO"
+	(global_label "ADS1292_MISO"
 		(shape input)
 		(at 170.18 90.17 0)
 		(fields_autoplaced yes)
@@ -3286,7 +3285,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_CS"
+	(global_label "ADS1292_CS"
 		(shape input)
 		(at 231.14 62.23 0)
 		(fields_autoplaced yes)
@@ -3332,7 +3331,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_SCK"
+	(global_label "ADS1292_SCK"
 		(shape input)
 		(at 170.18 87.63 0)
 		(fields_autoplaced yes)
@@ -3422,7 +3421,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_CLK"
+	(global_label "ADS1292_CLK"
 		(shape input)
 		(at 231.14 80.01 0)
 		(fields_autoplaced yes)
@@ -3468,7 +3467,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_RST"
+	(global_label "ADS1292_RST"
 		(shape input)
 		(at 170.18 69.85 0)
 		(fields_autoplaced yes)
@@ -3480,7 +3479,7 @@
 		)
 		(uuid "f4d528ee-7508-4458-903b-8c14263ef6aa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 187.256 69.85 0)
+			(at 185.986 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3492,7 +3491,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_CS"
+	(global_label "ADS1292_CS"
 		(shape input)
 		(at 170.18 82.55 0)
 		(fields_autoplaced yes)
@@ -3516,7 +3515,7 @@
 			)
 		)
 	)
-	(global_label "ADS1292R_START"
+	(global_label "ADS1292_START"
 		(shape input)
 		(at 231.14 74.93 0)
 		(fields_autoplaced yes)
