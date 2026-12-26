@@ -39089,7 +39089,7 @@
 				)
 			)
 		)
-		(property "Value" "47n"
+		(property "Value" "4.7n"
 			(at 181.61 122.174 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42707,7 +42707,7 @@
 				)
 			)
 		)
-		(property "Value" "47n"
+		(property "Value" "4.7n"
 			(at 181.61 114.554 90)
 			(show_name no)
 			(do_not_autoplace no)
